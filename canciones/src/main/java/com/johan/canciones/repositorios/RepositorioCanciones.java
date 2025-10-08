@@ -17,6 +17,6 @@ public interface RepositorioCanciones extends CrudRepository<Cancion, Long>{
     Cancion save(Cancion nuevaCancion);
 
 
-    void deldeleteById(Long idCancion);//necesario plao para elimnar 
+    public void deleteById(Long idCancion);//necesario plao para elimnar 
 
 }
