@@ -1,0 +1,21 @@
+h1{
+    color: brown;
+}
+
+
+table{
+    
+    
+    width: 650px;
+    border: 1px solid black;
+    
+}
+
+th{
+    text-align: left;
+}
+
+
+table, th, td {
+    border: 1px solid black;
+}
